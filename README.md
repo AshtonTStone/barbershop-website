@@ -1,30 +1,26 @@
-# Vintage Babershop Website
+# Vintage Barbershop Website
 
-A clean, responsive landing page for Vintage Barbershop, built with semantic HTML5 and prepared for custom CSS styling and JavaScript interactivity.
+A clean, responsive landing page for **Vintage Barbershop**, built with semantic HTML5 and prepared for custom CSS styling and JavaScript interactivity.
 
 ## Project Structure
 
 ```text
 barber-shop-website/
-
 ├── index.html          # Main landing page markup
-
+├── README.md           # Project documentation
 ├── css/
-    └── styles.css      # Stylesheet for layout, typography, and responsive design
-
+│   └── styles.css      # Stylesheet for layout, typography, and responsive design
 ├── js/
-    └── main.js         # Interactive mobile menu, dynamic year, and booking actions
-
+│   └── main.js         # Interactive mobile menu, dynamic year, and booking actions
 └── assets/
-    └── images/         # Hero and service card imagery (logo.png, hero.jpg, feature-1 to 3.jpg, feature-4.jpg)
+    └── images/         # Logo, hero, and service imagery (logo.png, hero.jpg, feature-1 to 3.jpg, feature-4.jpeg)
 ```
-
 
 ## Key Features
 
-** Full Description coming soon! **
+**Full Description coming soon!**
 
-## Author & Webmsater
+## Author & Webmaster
 
-* **Developer:** Ashton Scruggs
-* **Webmaster Contact:** <louisvillescrugger@gmail.com>
+* **Developer:** Chris Foderingham Sr.
+* **Webmaster Contact:** <chris.f@vetboss.com>
